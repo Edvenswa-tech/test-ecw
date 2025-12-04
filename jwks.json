@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "infera-ecw-key-1",
+      "use": "sig",
+      "alg": "RS256",
+      "n": "uagmUEV_SKHn-KGOb7JP_Og1pmvNeRF6hWVAH9vZ5ku7zG15Z5kQm1rUty6O7Eb02I5M0_MZ9KxstuGZ4MjwgoTiygJVlsuTj3nhnxtW1_OJK9hQJnkukWqNnvjuorc5qY8OyC4YUzlai2ZSYTdhKoCzpOVrX_nqCGEm8MBGdhTdephhok_CKx91l7q7TjDMRuza4mgT1hZT3Wa6BHj044h11-1ZYnLuyoOoB-c94mwCxsQbDoYVQONsgd-xJ1F9DwiVUaqZtyiSflEYE6gdjl_CjjnANPhMhRAIG7onwAQVnV1oXqJqOAEaRHm0nYhl-SLf2gDa2IDX4Y6u_RFxBw",
+      "e": "AQAB"
+    }
+  ]
+}
